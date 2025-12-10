@@ -1,0 +1,52 @@
+<head>
+    <title>Student Performance Dashboard</title>
+    <style>
+        /* General body styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f8;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #4CAF50;
+            color: white;
+            margin: 0;
+            font-size: 2em;
+        }
+
+        h2 {
+            color: #4CAF50;
+            margin-top: 40px;
+            margin-bottom: 10px;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        img {
+            display: block;
+            margin: 0 auto 30px auto;
+            max-width: 80%;
+            height: auto;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        iframe {
+            display: block;
+            margin: 20px auto 50px auto;
+            border: 2px solid #4CAF50;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        body h2:first-of-type {
+            margin-top: 20px;
+        }
+    </style>
+</head>
